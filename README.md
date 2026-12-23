@@ -35,15 +35,7 @@ Circuit design, sterilization and cost analysis were done by my teammates, and p
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Breath sample<br/>in Tedlar bag] --> B[Sealed glass<br/>chamber]
-    B --> C[Five gas<br/>sensors]
-    C --> D[Arduino Nano<br/>33 BLE Sense]
-    D --> E[Python logs<br/>to Excel]
-    E --> F[Filtering:<br/>DWT and<br/>Savitzky-Golay]
-    F --> G[Models: LSTM,<br/>Random Forest,<br/>RNN]
-```
+![Flow from breath sample to sealed chamber, gas sensors, Arduino, Python logging, filtering and models](images/how_it_works.svg)
 
 1. **Test the sensors.** We evaporated measured amounts of acetone in the chamber and took five readings at each of seven levels, from 6.25 to 2500 ppm.
 2. **Collect breath.** Each participant gave three breath readings after a 12-hour fast, along with a glucometer reading for comparison.
